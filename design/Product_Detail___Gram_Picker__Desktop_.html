@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purple Runtz — Product Detail &amp; Gram Picker — StickyLeaf</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="adb4f6dc81a61bf1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8231C2',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#9D4EDD',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#BD0042',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF3366',
+        'on-secondary-container': '#141318',
+        'tertiary': '#C6FF00',
+        'on-tertiary': '#151F00',
+        'tertiary-container': '#3A4D00',
+        'on-tertiary-container': '#D9FF78',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#141318',
+        'on-background': '#E5E1E8',
+        'surface': '#141318',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#3A383E',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1C1B20',
+        'surface-container': '#201F24',
+        'surface-container-high': '#2B292F',
+        'surface-container-highest': '#35343A',
+        'on-surface': '#E5E1E8',
+        'surface-variant': '#362D3C',
+        'on-surface-variant': '#D0C2D5',
+        'outline': '#655B6B',
+        'outline-variant': '#362D3C',
+        'inverse-surface': '#E5E1E8',
+        'inverse-on-surface': '#1C1B20',
+        'inverse-primary': '#8231C2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Montserrat:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Promo Ticker -->
+  <div class="bg-tertiary text-on-tertiary border-b-2 border-on-tertiary py-2 px-gutter-lg">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4 font-mono text-mono-sm uppercase tracking-wider">
+      <span>FREE EXPRESS DROP OVER $75</span>
+      <span>•</span>
+      <span>SMALL-BATCH INDOOR FLOWER BY THE GRAM</span>
+      <span>•</span>
+      <span>LAB TESTED • 21+ VERIFIED</span>
+    </div>
+  </div>
+
+  <!-- Contextual Detail Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b-2 border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-4 flex items-center justify-between gap-6">
+      <a href="../catalog-desktop/ShopCatalog.html" class="inline-flex items-center gap-2 font-label text-label-lg text-on-surface uppercase hover:text-tertiary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span>Back to Menu</span>
+      </a>
+
+      <a href="../storefront-desktop/StickyLeafHome.html" class="font-headline text-headline-sm text-on-surface uppercase tracking-tight">StickyLeaf</a>
+
+      <a href="../cart-checkout-desktop/CartCheckout.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 bg-primary text-on-primary border-2 border-on-surface rounded px-4 py-2 font-label text-label-md uppercase tracking-wider shadow-[3px_3px_0px_0px_#000000]">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+        <span data-design-text-token="label-md" class="tabular-nums">Bag (3)</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-10 flex flex-col gap-12">
+
+    <!-- 2-Column Product Detail -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <!-- Left: Media Showcase -->
+      <div class="lg:col-span-6 flex flex-col gap-4">
+        <div class="w-full aspect-square bg-surface-container-lowest border-2 border-outline rounded-md overflow-hidden shadow-[6px_6px_0px_0px_#000000]">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeFfCUIpecU-tHFgFBmGmkMfI2ALuHfhZsbluMMbwY-S83ZW6TjA5bDmvwGw6xbC69YHXj_fO7fr9cI4FPcLNOrjOwcifRsjrjBV7Ll37xSKMlKzP1YtfEwegg_3neuPibbhBv-d6nirysDvfXligvGIRSjQIpxX_h-nv0cK_zt3dn81KS6hprAgVZKnzIrCe0HeCb9dXDESOx_lFmnV-LLyJ6DsEjqH3jQtDVdQwHlcX4mFZAbNeivFOh" alt="Purple Runtz indoor exotic flower jar" class="w-full h-full object-cover" data-stitch-original-src="eb3af985852ab03c===../../images/flower_purple_runtz.jpg">
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+          <div class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-on-surface-variant uppercase">THC</span>
+            <span class="font-mono text-title-lg text-tertiary tabular-nums">29.2%</span>
+          </div>
+          <div class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-on-surface-variant uppercase">Terpenes</span>
+            <span class="font-mono text-title-lg text-on-surface tabular-nums">3.8%</span>
+          </div>
+          <div class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-on-surface-variant uppercase">Harvest</span>
+            <span class="font-mono text-title-lg text-on-surface tabular-nums">Batch #42</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Info + Gram Picker -->
+      <div class="lg:col-span-6 flex flex-col gap-6 bg-surface-container-low border-2 border-outline rounded-md p-6 sm:p-8 shadow-[6px_6px_0px_0px_#000000]">
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center gap-2">
+            <span class="font-label text-label-md bg-primary text-on-primary px-3 py-1 rounded-full uppercase">Indica</span>
+            <span class="font-mono text-mono-sm bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full uppercase">Top Shelf Indoor</span>
+          </div>
+          <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase">Purple Runtz</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            Loud candy-fruit nose backed by heavy diesel gas. Hand-trimmed, cold-cured for 21 days for a smooth white-ash burn.
+          </p>
+        </div>
+
+        <!-- Gram Picker -->
+        <div class="flex flex-col gap-3 pt-4 border-t-2 border-outline-variant">
+          <div class="flex items-center justify-between gap-2">
+            <span data-design-text-token="label-lg" class="font-label text-label-md sm:text-label-lg text-on-surface uppercase tracking-wider">Pick Weight (Per Gram)</span>
+            <span id="selected-weight-readout" class="font-mono text-mono-md text-tertiary tabular-nums">3.5g — $45.00</span>
+          </div>
+
+          <div class="grid grid-cols-5 gap-2.5" id="gram-picker">
+            <button type="button" data-grams="1g" data-price="15.00" class="gram-btn bg-surface-container-high text-on-surface border-2 border-outline rounded py-3 px-2 flex flex-col items-center gap-0.5 hover:border-tertiary transition-colors duration-state-change">
+              <span class="font-mono text-mono-md tabular-nums">1g</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">$15</span>
+            </button>
+            <button type="button" data-grams="3.5g" data-price="45.00" aria-pressed="true" class="gram-btn bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded py-3 px-2 flex flex-col items-center gap-0.5">
+              <span class="font-mono text-mono-md tabular-nums">3.5g</span>
+              <span class="font-mono text-mono-sm tabular-nums">$45</span>
+            </button>
+            <button type="button" data-grams="7g" data-price="85.00" class="gram-btn bg-surface-container-high text-on-surface border-2 border-outline rounded py-3 px-2 flex flex-col items-center gap-0.5 hover:border-tertiary transition-colors duration-state-change">
+              <span class="font-mono text-mono-md tabular-nums">7g</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">$85</span>
+            </button>
+            <button type="button" data-grams="14g" data-price="160.00" class="gram-btn bg-surface-container-high text-on-surface border-2 border-outline rounded py-3 px-2 flex flex-col items-center gap-0.5 hover:border-tertiary transition-colors duration-state-change">
+              <span class="font-mono text-mono-md tabular-nums">14g</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">$160</span>
+            </button>
+            <button type="button" data-grams="28g" data-price="280.00" class="gram-btn bg-surface-container-high text-on-surface border-2 border-outline rounded py-3 px-2 flex flex-col items-center gap-0.5 hover:border-tertiary transition-colors duration-state-change">
+              <span class="font-mono text-mono-md tabular-nums">28g</span>
+              <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">$280</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Terpene & Effects -->
+        <div class="flex flex-wrap gap-2">
+          <span class="font-label text-label-md bg-surface-container-high text-on-surface border border-outline rounded-full px-3 py-1">Euphoric</span>
+          <span class="font-label text-label-md bg-surface-container-high text-on-surface border border-outline rounded-full px-3 py-1">Heavy Body Melt</span>
+          <span class="font-label text-label-md bg-surface-container-high text-on-surface border border-outline rounded-full px-3 py-1">Sweet Berry Gas</span>
+        </div>
+
+        <!-- Primary Add CTA -->
+        <div class="pt-2 flex flex-col gap-3">
+          <a href="../cart-checkout-desktop/CartCheckout.html" id="add-bag-cta" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded px-4 sm:px-6 py-4 font-label text-label-md sm:text-label-lg uppercase tracking-wider shadow-[4px_4px_0px_0px_#000000] hover:bg-on-tertiary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_shopping_cart</span>
+            <span id="add-bag-label" data-design-text-token="label-lg" class="tabular-nums">Add 3.5g to Bag — $45.00</span>
+          </a>
+          <span class="font-mono text-mono-sm text-on-surface-variant text-center">COA Lab Verified • Ships Discreetly Same Day</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Desktop Footer -->
+  <footer class="bg-surface-container-lowest border-t-2 border-outline mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col gap-1">
+        <span class="font-headline text-headline-sm text-on-surface uppercase">StickyLeaf Dispensary</span>
+        <span class="font-mono text-mono-sm text-on-surface-variant">LICENSE #C10-0008421-LIC • 21+ ADULTS ONLY • LAB TESTED</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 font-label text-label-md text-on-surface-variant uppercase">
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Flower</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Gummies</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">CBD</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Merch</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Accessories</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btns = document.querySelectorAll('.gram-btn');
+      const readout = document.getElementById('selected-weight-readout');
+      const ctaLabel = document.getElementById('add-bag-label');
+      btns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          btns.forEach((b) => {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('bg-tertiary', 'text-on-tertiary', 'border-on-tertiary');
+            b.classList.add('bg-surface-container-high', 'text-on-surface', 'border-outline');
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.remove('bg-surface-container-high', 'text-on-surface', 'border-outline');
+          btn.classList.add('bg-tertiary', 'text-on-tertiary', 'border-on-tertiary');
+          const g = btn.getAttribute('data-grams');
+          const p = btn.getAttribute('data-price');
+          if (readout) readout.textContent = g + ' — $' + p;
+          if (ctaLabel) ctaLabel.textContent = 'Add ' + g + ' to Bag — $' + p;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

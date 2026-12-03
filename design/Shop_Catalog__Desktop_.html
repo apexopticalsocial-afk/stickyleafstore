@@ -1,0 +1,420 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Catalog — StickyLeaf</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="adb4f6dc81a61bf1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8231C2',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#9D4EDD',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#BD0042',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF3366',
+        'on-secondary-container': '#141318',
+        'tertiary': '#C6FF00',
+        'on-tertiary': '#151F00',
+        'tertiary-container': '#3A4D00',
+        'on-tertiary-container': '#D9FF78',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#141318',
+        'on-background': '#E5E1E8',
+        'surface': '#141318',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#3A383E',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1C1B20',
+        'surface-container': '#201F24',
+        'surface-container-high': '#2B292F',
+        'surface-container-highest': '#35343A',
+        'on-surface': '#E5E1E8',
+        'surface-variant': '#362D3C',
+        'on-surface-variant': '#D0C2D5',
+        'outline': '#655B6B',
+        'outline-variant': '#362D3C',
+        'inverse-surface': '#E5E1E8',
+        'inverse-on-surface': '#1C1B20',
+        'inverse-primary': '#8231C2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Montserrat:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Promo Ticker -->
+  <div class="bg-tertiary text-on-tertiary border-b-2 border-on-tertiary py-2 px-gutter-lg">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-4 font-mono text-mono-sm uppercase tracking-wider">
+      <span>FREE EXPRESS DROP OVER $75</span>
+      <span>•</span>
+      <span>SMALL-BATCH INDOOR FLOWER BY THE GRAM</span>
+      <span>•</span>
+      <span>LAB TESTED • 21+ VERIFIED</span>
+    </div>
+  </div>
+
+  <!-- Shared Desktop Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b-2 border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-4 flex items-center justify-between gap-6">
+      <a href="../storefront-desktop/StickyLeafHome.html" class="flex items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-9 h-9 bg-primary text-on-primary border-2 border-on-surface rounded shadow-[2px_2px_0px_0px_#000000]">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+        </span>
+        <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface uppercase tracking-tight">StickyLeaf</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-6">
+        <a href="../storefront-desktop/StickyLeafHome.html" class="font-label text-label-lg text-on-surface-variant uppercase tracking-wider hover:text-tertiary transition-colors duration-state-change">Drops</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="font-label text-label-lg text-tertiary uppercase tracking-wider border-b-2 border-tertiary pb-0.5">Flower</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="font-label text-label-lg text-on-surface-variant uppercase tracking-wider hover:text-tertiary transition-colors duration-state-change">Gummies</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="font-label text-label-lg text-on-surface-variant uppercase tracking-wider hover:text-tertiary transition-colors duration-state-change">CBD</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="font-label text-label-lg text-on-surface-variant uppercase tracking-wider hover:text-tertiary transition-colors duration-state-change">Merch &amp; Gear</a>
+      </nav>
+
+      <div class="flex items-center gap-3 shrink-0">
+        <a href="../catalog-desktop/ShopCatalog.html" aria-label="Search catalog" class="inline-flex items-center justify-center w-10 h-10 bg-surface-container-high text-on-surface border-2 border-outline rounded hover:border-tertiary hover:text-tertiary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </a>
+        <a href="../cart-checkout-desktop/CartCheckout.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 inline-flex items-center justify-center gap-2 bg-primary text-on-primary border-2 border-on-surface rounded px-4 py-2 font-label text-label-md uppercase tracking-wider shadow-[3px_3px_0px_0px_#000000] hover:bg-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-md" class="tabular-nums">Bag (3)</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-8 flex flex-col gap-8">
+
+    <!-- Page Header & Search -->
+    <section class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b-2 border-outline pb-6">
+      <div class="flex flex-col gap-2">
+        <span class="font-mono text-mono-sm text-tertiary uppercase tracking-wider">Full Dispensary &amp; Street Menu</span>
+        <h1 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-on-surface uppercase">The Stash Catalog</h1>
+      </div>
+
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full md:w-80">
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-on-surface-variant">search</span>
+          <input id="catalog-search" type="search" placeholder="Search strains, gummies, hoodies..." class="w-full bg-surface-container-lowest text-on-surface placeholder-outline border-2 border-outline rounded pl-11 pr-4 py-2.5 font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-tertiary">
+        </div>
+      </label>
+    </section>
+
+    <!-- Category Filter Chips -->
+    <section aria-label="Category filters" class="flex flex-wrap items-center justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-2.5" id="filter-chips">
+        <button data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" type="button" aria-pressed="true" class="filter-chip inline-flex items-center gap-2 bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded-full px-4 py-2 font-label text-label-md uppercase tracking-wider">
+          <span data-design-text-token="label-md">All Drops (8)</span>
+        </button>
+        <button data-filter="flower" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-4 py-2 font-label text-label-md uppercase tracking-wider hover:border-tertiary">
+          <span data-design-text-token="label-md">Flower / Gram</span>
+        </button>
+        <button data-filter="gummies" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-4 py-2 font-label text-label-md uppercase tracking-wider hover:border-tertiary">
+          <span data-design-text-token="label-md">Gummies</span>
+        </button>
+        <button data-filter="cbd" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-4 py-2 font-label text-label-md uppercase tracking-wider hover:border-tertiary">
+          <span data-design-text-token="label-md">CBD Relief</span>
+        </button>
+        <button data-filter="merch" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-4 py-2 font-label text-label-md uppercase tracking-wider hover:border-tertiary">
+          <span data-design-text-token="label-md">Shirts, Hoodies &amp; Hats</span>
+        </button>
+        <button data-filter="gear" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" aria-pressed="false" class="filter-chip inline-flex items-center gap-2 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-4 py-2 font-label text-label-md uppercase tracking-wider hover:border-tertiary">
+          <span data-design-text-token="label-md">Accessories</span>
+        </button>
+      </div>
+      <span id="result-count" class="font-mono text-mono-sm text-on-surface-variant tabular-nums">SHOWING 8 ITEMS</span>
+    </section>
+
+    <!-- 4-Column Product Grid -->
+    <section id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+      <!-- 1: Purple Runtz -->
+      <article data-category="flower" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeFfCUIpecU-tHFgFBmGmkMfI2ALuHfhZsbluMMbwY-S83ZW6TjA5bDmvwGw6xbC69YHXj_fO7fr9cI4FPcLNOrjOwcifRsjrjBV7Ll37xSKMlKzP1YtfEwegg_3neuPibbhBv-d6nirysDvfXligvGIRSjQIpxX_h-nv0cK_zt3dn81KS6hprAgVZKnzIrCe0HeCb9dXDESOx_lFmnV-LLyJ6DsEjqH3jQtDVdQwHlcX4mFZAbNeivFOh" alt="Purple Runtz flower" class="w-full h-full object-cover" data-stitch-original-src="eb3af985852ab03c===../../images/flower_purple_runtz.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Purple Runtz</h2>
+              <p class="font-mono text-mono-sm text-tertiary tabular-nums">29.2% THC • 1g–28g</p>
+            </div>
+            <span class="font-label text-label-md bg-primary text-on-primary px-2.5 py-0.5 rounded-full uppercase">Indica</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Sweet candy gas with dense frosty purple nugs.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">From $15/g</span>
+          <a href="../product-detail-desktop/ProductDetail.html" class="bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded px-3 py-1.5 font-label text-label-md uppercase">Pick Grams</a>
+        </footer>
+      </article>
+
+      <!-- 2: Lemon Cherry Gelato -->
+      <article data-category="flower" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZr6RrnwOXZHsYRc7yJUh8HKoP8A_VQb5sRdzweVzPJxfuGazXEsr6abad0ULHpmfyu7VagOTWdhb5GpBuNPuuvY3iqFbp5jaDzShfEZTNMUYrjCibV2_qj76so7QDSS493ewY8CXu1lTIKS943AOngvB-w3pH5mYjCTahDzN7cnzcrFkR-siJsmTARnKh_NLtbw5BdopUcPJTZ8DrouokaYhX3O3Sx8kG39AZhcbpYhWbjtQGLYQvoL5h" alt="Lemon Cherry Gelato flower" class="w-full h-full object-cover" data-stitch-original-src="09b59d0fc853e81e===../../images/flower_lemon_cherry.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Lemon Cherry</h2>
+              <p class="font-mono text-mono-sm text-tertiary tabular-nums">28.4% THC • 1g–28g</p>
+            </div>
+            <span class="font-label text-label-md bg-primary text-on-primary px-2.5 py-0.5 rounded-full uppercase">Hybrid</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Citrus cherry funk with loud creamy exhale.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">From $16/g</span>
+          <a href="../product-detail-desktop/ProductDetail.html" class="bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded px-3 py-1.5 font-label text-label-md uppercase">Pick Grams</a>
+        </footer>
+      </article>
+
+      <!-- 3: Sour Watermelon Rings -->
+      <article data-category="gummies" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs_Av2-bZc0xAxx8ZUTXLoNfXXyddAqJVdaTv9lsSAf2fyCgK3ukQzRntXPgQb8ewNoXntm5vxPqPlaHpU_hoWHPP-q3QigH99IB17i_z1M98yozut-5GBArf6-uPKk8dDWMK9GBwtP2dHJBzFv_D2wTbdS-Txad2BsgNndO2g8EC3exzSreDPa-ywLIYrFtGvQbgo1VZB62C4JPo2GGlydXq0-Aqkv9HEWjU7rDnAdwAUJGDdQwRSXA" alt="Sour Watermelon Rings gummies" class="w-full h-full object-cover" data-stitch-original-src="03671eec2731e258===../../images/gummies_sour_rings.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Sour Melon Rings</h2>
+              <p class="font-mono text-mono-sm text-secondary-container tabular-nums">100mg THC • 10pc</p>
+            </div>
+            <span class="font-label text-label-md bg-secondary text-on-secondary px-2.5 py-0.5 rounded-full uppercase">Gummies</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Live-rosin sour rings with zero bitter aftertaste.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">$24.00</span>
+          <a href="../cart-checkout-desktop/CartCheckout.html" class="bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">Add to Bag</a>
+        </footer>
+      </article>
+
+      <!-- 4: Nightshift CBD Drops -->
+      <article data-category="cbd" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfcKYemeJn4jW07iGfqrdfvPO2Py_Dl2p9zbev2F0z6i9o6BgIJnEOcAgCYFzKCT8ET9dLDn-8RM6dTRXkqQRPhBQ8IubT6vatH0zLb3i_ETgzVGI1GrPHHW2zi9EI1Ki5-MCUuSzkrZzyWN_xagzQVhN3Yn440ujDQ4AsMD4R8KauNDl0BGVYFIqvIJFhkFKVCPA_Sg21_Rdc8J64Q2xWLK8bu5FzXjjfiZpQWATitstDXcMuts7n" alt="Nightshift CBD Relief Drops" class="w-full h-full object-cover" data-stitch-original-src="0ff5dd8faefa6494===../../images/cbd_relief_drops.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Nightshift CBD Drops</h2>
+              <p class="font-mono text-mono-sm text-tertiary tabular-nums">1500mg CBD • 30ml</p>
+            </div>
+            <span class="font-label text-label-md bg-tertiary-container text-on-tertiary-container px-2.5 py-0.5 rounded-full uppercase">CBD</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Full-spectrum recovery tincture with zero high.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">$54.00</span>
+          <a href="../cart-checkout-desktop/CartCheckout.html" class="bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">Add to Bag</a>
+        </footer>
+      </article>
+
+      <!-- 5: Drop 04 Hoodie -->
+      <article data-category="merch" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCppLtNERB03bH3IBVWqcLDgKT7VR8gfgpcZcHVijUQNMvyx2kKgT-208Wtn6qwcyYlMkN5J0hksfjX6VUrbNr8APkRKUglyUihcuLDnxmgsoMgpuvRTNKPlld4eiWaJYBwvXDpuxNY4v1L0HvNy82WCQctG_iD9ZwJLE_fll5pJ_pOXp-gwXKr5i4IQAFTJSFbJpT3bRZipppjuXoGEo9AQE3TmE8_8CbTFvMlYcTGq3iRag" alt="Drop 04 Heavyweight Hoodie" class="w-full h-full object-cover" data-stitch-original-src="cca38637ddf20538===../../images/merch_hoodie.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Drop 04 Hoodie</h2>
+              <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums">480GSM • S–XXL</p>
+            </div>
+            <span class="font-label text-label-md bg-surface-variant text-on-surface-variant px-2.5 py-0.5 rounded-full uppercase">Hoodie</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Boxy washed black fleece with puff-ink art.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">$88.00</span>
+          <a href="../cart-checkout-desktop/CartCheckout.html" class="bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">Add to Bag</a>
+        </footer>
+      </article>
+
+      <!-- 6: Westside Snapback & Tee -->
+      <article data-category="merch" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7QjNpItzq_mfyLtolENgllZMO0MaW_6VEIMoqS-keqiZ7XbVHl73SDpLGOP9LUvPWsWWJPCLnVHNsK1BL8OnNqubq2SrYysvWP6hRbkLh4vPYUKYVR31l9hyk9Rx2AacJnY5_jcFrGdlxvkGxZ5NBlIhSQfbcVRMiM_Nb0UMxKScg9tp5_UHg8KvYbXeU_WCI65Wr8wzMSgSIZe-WEitiEbrhuFvreUKlpe0FwXNQAJz-iRk" alt="Westside Crown Snapback and Tee" class="w-full h-full object-cover" data-stitch-original-src="01cc406d84f01c49===../../images/merch_snapback.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Crown Snapback &amp; Tee</h2>
+              <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums">OSFA / M–XXL</p>
+            </div>
+            <span class="font-label text-label-md bg-surface-variant text-on-surface-variant px-2.5 py-0.5 rounded-full uppercase">Hat + Tee</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">3D embroidered snapback paired with 260gsm tee.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">$58.00</span>
+          <a href="../cart-checkout-desktop/CartCheckout.html" class="bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">Add to Bag</a>
+        </footer>
+      </article>
+
+      <!-- 7: Prism Glass Rig -->
+      <article data-category="gear" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLkfXrMEUEUb6DU_8VQxn3-ost1OMZ8Gu5hj7JLjl2e_zYydy_ki6x7u4tgQFnlm_q34WlqtX4-hZgEWv9TxqdTZ9k7gOBeb8Zuc3rn9s2_EFWRFjpe0DDpEYznK7XaHDmwrTgQrV2w4UlCgAYVExXe9r1W_XSVBkc-1nAtw_GDA0OzCjOtonTUdZ0EiFOF1TvWpJ0aoTp-Ytl-xXCACeEHJr2cL-mTw-QTY7ezywu5tsoDzi7" alt="Prism Borosilicate Glass Rig" class="w-full h-full object-cover" data-stitch-original-src="4765acf7aab80754===../../images/gear_glass_rig.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Prism Glass Rig</h2>
+              <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums">7MM BORO • 14MM</p>
+            </div>
+            <span class="font-label text-label-md bg-tertiary-container text-on-tertiary-container px-2.5 py-0.5 rounded-full uppercase">Gear</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Iridescent borosilicate rig + anodized grinder.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">$120.00</span>
+          <a href="../cart-checkout-desktop/CartCheckout.html" class="bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">Add to Bag</a>
+        </footer>
+      </article>
+
+      <!-- 8: Deep Freeze CBD Balm -->
+      <article data-category="cbd" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-item h-full bg-surface-container-low border-2 border-outline rounded-md p-4 flex flex-col justify-between gap-4 hover:border-tertiary transition-colors duration-state-change">
+        <div class="flex flex-col gap-3">
+          <a href="../product-detail-desktop/ProductDetail.html" class="block w-full h-44 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfcKYemeJn4jW07iGfqrdfvPO2Py_Dl2p9zbev2F0z6i9o6BgIJnEOcAgCYFzKCT8ET9dLDn-8RM6dTRXkqQRPhBQ8IubT6vatH0zLb3i_ETgzVGI1GrPHHW2zi9EI1Ki5-MCUuSzkrZzyWN_xagzQVhN3Yn440ujDQ4AsMD4R8KauNDl0BGVYFIqvIJFhkFKVCPA_Sg21_Rdc8J64Q2xWLK8bu5FzXjjfiZpQWATitstDXcMuts7n" alt="Deep Freeze CBD Recovery Balm" class="w-full h-full object-cover" data-stitch-original-src="0ff5dd8faefa6494===../../images/cbd_relief_drops.jpg">
+          </a>
+          <header class="flex items-start justify-between gap-2">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-md text-on-surface">Deep Freeze Balm</h2>
+              <p class="font-mono text-mono-sm text-tertiary tabular-nums">1000mg CBD • 60ml</p>
+            </div>
+            <span class="font-label text-label-md bg-tertiary-container text-on-tertiary-container px-2.5 py-0.5 rounded-full uppercase">CBD</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant">Cooling menthol &amp; arnica salve for sore joints.</p>
+        </div>
+        <footer class="pt-3 border-t border-outline-variant flex items-center justify-between gap-2">
+          <span class="font-mono text-mono-md text-on-surface tabular-nums">$42.00</span>
+          <a href="../cart-checkout-desktop/CartCheckout.html" class="bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">Add to Bag</a>
+        </footer>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Shared Desktop Footer -->
+  <footer class="bg-surface-container-lowest border-t-2 border-outline mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex flex-col gap-1">
+        <span class="font-headline text-headline-sm text-on-surface uppercase">StickyLeaf Dispensary</span>
+        <span class="font-mono text-mono-sm text-on-surface-variant">LICENSE #C10-0008421-LIC • 21+ ADULTS ONLY • LAB TESTED</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-6 font-label text-label-md text-on-surface-variant uppercase">
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Flower</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Gummies</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">CBD</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Merch</a>
+        <a href="../catalog-desktop/ShopCatalog.html" class="hover:text-tertiary">Accessories</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const items = document.querySelectorAll('.catalog-item');
+      const countEl = document.getElementById('result-count');
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const filter = chip.getAttribute('data-filter');
+          chips.forEach((c) => {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-tertiary', 'text-on-tertiary', 'border-on-tertiary');
+            c.classList.add('bg-surface-container-high', 'text-on-surface', 'border-outline');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-surface-container-high', 'text-on-surface', 'border-outline');
+          chip.classList.add('bg-tertiary', 'text-on-tertiary', 'border-on-tertiary');
+          let visible = 0;
+          items.forEach((item) => {
+            const match = filter === 'all' || item.getAttribute('data-category') === filter;
+            item.classList.toggle('hidden', !match);
+            if (match) visible++;
+          });
+          if (countEl) countEl.textContent = 'SHOWING ' + visible + ' ITEMS';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

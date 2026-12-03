@@ -1,0 +1,6 @@
+{
+  "name": "StickyLeaf",
+  "description": "Top shelf dispensary & street drops — small-batch indoor flower by the gram, live-rosin gummies, CBD relief, heavyweight merch, and borosilicate glass gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart &amp; Checkout — StickyLeaf</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="adb4f6dc81a61bf1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8231C2',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#9D4EDD',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#BD0042',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF3366',
+        'on-secondary-container': '#141318',
+        'tertiary': '#C6FF00',
+        'on-tertiary': '#151F00',
+        'tertiary-container': '#3A4D00',
+        'on-tertiary-container': '#D9FF78',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#141318',
+        'on-background': '#E5E1E8',
+        'surface': '#141318',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#3A383E',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1C1B20',
+        'surface-container': '#201F24',
+        'surface-container-high': '#2B292F',
+        'surface-container-highest': '#35343A',
+        'on-surface': '#E5E1E8',
+        'surface-variant': '#362D3C',
+        'on-surface-variant': '#D0C2D5',
+        'outline': '#655B6B',
+        'outline-variant': '#362D3C',
+        'inverse-surface': '#E5E1E8',
+        'inverse-on-surface': '#1C1B20',
+        'inverse-primary': '#8231C2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Montserrat:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Task Flow Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b-2 border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-4 flex items-center justify-between gap-6">
+      <a href="../catalog-desktop/ShopCatalog.html" class="inline-flex items-center gap-2 font-label text-label-lg text-on-surface uppercase hover:text-tertiary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span>Keep Shopping</span>
+      </a>
+      <span class="font-headline text-headline-sm text-on-surface uppercase tracking-tight">StickyLeaf Checkout</span>
+      <span class="font-mono text-mono-sm bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full uppercase">21+ ID Verified</span>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+      <!-- Left: Stash Bag + Delivery Form -->
+      <div class="lg:col-span-7 flex flex-col gap-8">
+        <!-- Bag Items -->
+        <section class="flex flex-col gap-4">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface uppercase">Your Stash (3 Items)</h1>
+
+          <div class="flex flex-col gap-3">
+            <!-- Item 1 -->
+            <div class="bg-surface-container-low border-2 border-outline rounded-md p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeFfCUIpecU-tHFgFBmGmkMfI2ALuHfhZsbluMMbwY-S83ZW6TjA5bDmvwGw6xbC69YHXj_fO7fr9cI4FPcLNOrjOwcifRsjrjBV7Ll37xSKMlKzP1YtfEwegg_3neuPibbhBv-d6nirysDvfXligvGIRSjQIpxX_h-nv0cK_zt3dn81KS6hprAgVZKnzIrCe0HeCb9dXDESOx_lFmnV-LLyJ6DsEjqH3jQtDVdQwHlcX4mFZAbNeivFOh" alt="Purple Runtz" class="w-16 h-16 rounded border border-outline-variant object-cover" data-stitch-original-src="eb3af985852ab03c===../../images/flower_purple_runtz.jpg">
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Purple Runtz — 3.5g</h2>
+                  <p class="font-mono text-mono-sm text-tertiary tabular-nums">29.2% THC • Indica</p>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">$45.00</span>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-surface-container-low border-2 border-outline rounded-md p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs_Av2-bZc0xAxx8ZUTXLoNfXXyddAqJVdaTv9lsSAf2fyCgK3ukQzRntXPgQb8ewNoXntm5vxPqPlaHpU_hoWHPP-q3QigH99IB17i_z1M98yozut-5GBArf6-uPKk8dDWMK9GBwtP2dHJBzFv_D2wTbdS-Txad2BsgNndO2g8EC3exzSreDPa-ywLIYrFtGvQbgo1VZB62C4JPo2GGlydXq0-Aqkv9HEWjU7rDnAdwAUJGDdQwRSXA" alt="Sour Melon Rings" class="w-16 h-16 rounded border border-outline-variant object-cover" data-stitch-original-src="03671eec2731e258===../../images/gummies_sour_rings.jpg">
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sour Melon Rings — 100mg</h2>
+                  <p class="font-mono text-mono-sm text-secondary-container tabular-nums">10pc Live Rosin</p>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">$24.00</span>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-surface-container-low border-2 border-outline rounded-md p-4 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCppLtNERB03bH3IBVWqcLDgKT7VR8gfgpcZcHVijUQNMvyx2kKgT-208Wtn6qwcyYlMkN5J0hksfjX6VUrbNr8APkRKUglyUihcuLDnxmgsoMgpuvRTNKPlld4eiWaJYBwvXDpuxNY4v1L0HvNy82WCQctG_iD9ZwJLE_fll5pJ_pOXp-gwXKr5i4IQAFTJSFbJpT3bRZipppjuXoGEo9AQE3TmE8_8CbTFvMlYcTGq3iRag" alt="Drop 04 Hoodie" class="w-16 h-16 rounded border border-outline-variant object-cover" data-stitch-original-src="cca38637ddf20538===../../images/merch_hoodie.jpg">
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Drop 04 Hoodie — Size L</h2>
+                  <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums">480GSM Black Fleece</p>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">$88.00</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Delivery Details -->
+        <section class="bg-surface-container-low border-2 border-outline rounded-md p-6 flex flex-col gap-5">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface uppercase">Drop-Off Details</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase tracking-wider">Full Name (Matches ID)</span>
+              <input type="text" placeholder="Devon Carter" class="w-full bg-surface-container-lowest text-on-surface placeholder-outline border-2 border-outline rounded px-4 py-2.5 font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-tertiary">
+            </label>
+            <label class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase tracking-wider">Mobile Phone</span>
+              <input type="tel" inputmode="numeric" placeholder="(323) 555-0194" class="w-full bg-surface-container-lowest text-on-surface placeholder-outline border-2 border-outline rounded px-4 py-2.5 font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-tertiary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase tracking-wider">Delivery Street Address</span>
+            <input type="text" placeholder="420 Melrose Ave, Apt 4B, Los Angeles, CA 90046" class="w-full bg-surface-container-lowest text-on-surface placeholder-outline border-2 border-outline rounded px-4 py-2.5 font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-tertiary">
+          </label>
+        </section>
+      </div>
+
+      <!-- Right: Order Summary -->
+      <aside class="lg:col-span-5 bg-surface-container border-2 border-outline rounded-md p-6 flex flex-col gap-6 shadow-[6px_6px_0px_0px_#000000]">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface uppercase">Order Summary</h2>
+
+        <div class="flex flex-col gap-3 font-mono text-mono-md border-b-2 border-outline-variant pb-4">
+          <div class="flex justify-between">
+            <span class="text-on-surface-variant">Subtotal</span>
+            <span class="tabular-nums">$157.00</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-on-surface-variant">Express Drop</span>
+            <span class="text-tertiary tabular-nums">FREE</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-on-surface-variant">Excise &amp; Sales Tax</span>
+            <span class="tabular-nums">$18.84</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <span class="font-headline text-headline-sm text-on-surface uppercase">Total</span>
+          <span class="font-mono text-headline-md text-tertiary tabular-nums">$175.84</span>
+        </div>
+
+        <button type="button" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded px-6 py-4 font-label text-label-lg uppercase tracking-wider shadow-[4px_4px_0px_0px_#000000] hover:bg-on-tertiary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="tabular-nums">Lock In Order — $175.84</span>
+        </button>
+
+        <p class="font-mono text-mono-sm text-on-surface-variant text-center">
+          Pay via Debit, Cashless ATM, or Cash at Drop-Off. 21+ ID check required.
+        </p>
+      </aside>
+
+    </div>
+  </main>
+
+
+
+</body></html>

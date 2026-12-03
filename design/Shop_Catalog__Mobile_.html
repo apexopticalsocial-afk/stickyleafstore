@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Catalog Mobile — StickyLeaf</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="adb4f6dc81a61bf1===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#8231C2',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#9D4EDD',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#BD0042',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FF3366',
+        'on-secondary-container': '#141318',
+        'tertiary': '#C6FF00',
+        'on-tertiary': '#151F00',
+        'tertiary-container': '#3A4D00',
+        'on-tertiary-container': '#D9FF78',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#141318',
+        'on-background': '#E5E1E8',
+        'surface': '#141318',
+        'surface-dim': '#0E0E12',
+        'surface-bright': '#3A383E',
+        'surface-container-lowest': '#0E0E12',
+        'surface-container-low': '#1C1B20',
+        'surface-container': '#201F24',
+        'surface-container-high': '#2B292F',
+        'surface-container-highest': '#35343A',
+        'on-surface': '#E5E1E8',
+        'surface-variant': '#362D3C',
+        'on-surface-variant': '#D0C2D5',
+        'outline': '#655B6B',
+        'outline-variant': '#362D3C',
+        'inverse-surface': '#E5E1E8',
+        'inverse-on-surface': '#1C1B20',
+        'inverse-primary': '#8231C2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Montserrat"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=Montserrat:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col pb-20">
+
+  <!-- Top Promo Bar -->
+  <div class="bg-tertiary text-on-tertiary border-b-2 border-on-tertiary py-1.5 px-4 text-center">
+    <span class="font-mono text-mono-sm uppercase tracking-wider">FREE EXPRESS DROP OVER $75 • 21+ VERIFIED</span>
+  </div>
+
+  <!-- Mobile Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b-2 border-outline px-4 py-3 flex items-center justify-between gap-3">
+    <a href="../storefront-mobile/StickyLeafHomeMobile.html" class="flex items-center gap-2">
+      <span class="inline-flex items-center justify-center w-8 h-8 bg-primary text-on-primary border-2 border-on-surface rounded">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+      </span>
+      <span class="font-headline text-headline-sm text-on-surface uppercase tracking-tight">StickyLeaf</span>
+    </a>
+    <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="inline-flex items-center gap-1.5 bg-primary text-on-primary border-2 border-on-surface rounded px-3 py-1.5 font-label text-label-md uppercase">
+      <span class="material-symbols-outlined text-body-lg" aria-hidden="true">shopping_bag</span>
+      <span class="tabular-nums">Bag (3)</span>
+    </a>
+  </header>
+
+  <main class="flex-1 px-4 py-5 flex flex-col gap-5">
+
+    <div class="flex flex-col gap-1">
+      <span class="font-mono text-mono-sm text-tertiary uppercase">Full Menu</span>
+      <h1 data-design-text-token="display-md-mobile" class="font-display text-display-md-mobile text-on-surface uppercase">The Stash Catalog</h1>
+    </div>
+
+    <!-- Search -->
+    <label class="relative flex items-center">
+      <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-on-surface-variant">search</span>
+      <input type="search" placeholder="Search strains, gummies, hoodies..." class="w-full bg-surface-container-lowest text-on-surface placeholder-outline border-2 border-outline rounded pl-11 pr-4 py-2.5 font-body text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus:border-tertiary">
+    </label>
+
+    <!-- Scrollable Filter Chips -->
+    <div class="flex items-center gap-2 overflow-x-auto pb-1">
+      <button type="button" class="shrink-0 bg-tertiary text-on-tertiary border-2 border-on-tertiary rounded-full px-3.5 py-1.5 font-label text-label-md uppercase">All</button>
+      <button type="button" class="shrink-0 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-3.5 py-1.5 font-label text-label-md uppercase">Flower/g</button>
+      <button type="button" class="shrink-0 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-3.5 py-1.5 font-label text-label-md uppercase">Gummies</button>
+      <button type="button" class="shrink-0 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-3.5 py-1.5 font-label text-label-md uppercase">CBD</button>
+      <button type="button" class="shrink-0 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-3.5 py-1.5 font-label text-label-md uppercase">Merch</button>
+      <button type="button" class="shrink-0 bg-surface-container-high text-on-surface border-2 border-outline rounded-full px-3.5 py-1.5 font-label text-label-md uppercase">Gear</button>
+    </div>
+
+    <!-- 2-Column Mobile Grid -->
+    <section class="grid grid-cols-2 gap-3 items-stretch">
+      <article class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-col gap-2">
+          <a href="../product-detail-mobile/ProductDetailMobile.html" class="block h-28 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeFfCUIpecU-tHFgFBmGmkMfI2ALuHfhZsbluMMbwY-S83ZW6TjA5bDmvwGw6xbC69YHXj_fO7fr9cI4FPcLNOrjOwcifRsjrjBV7Ll37xSKMlKzP1YtfEwegg_3neuPibbhBv-d6nirysDvfXligvGIRSjQIpxX_h-nv0cK_zt3dn81KS6hprAgVZKnzIrCe0HeCb9dXDESOx_lFmnV-LLyJ6DsEjqH3jQtDVdQwHlcX4mFZAbNeivFOh" alt="Purple Runtz" class="w-full h-full object-cover" data-stitch-original-src="eb3af985852ab03c===../../images/flower_purple_runtz.jpg">
+          </a>
+          <h2 class="font-title text-title-md text-on-surface">Purple Runtz</h2>
+          <span class="font-mono text-mono-sm text-tertiary tabular-nums">29.2% • $15/g</span>
+        </div>
+        <a href="../product-detail-mobile/ProductDetailMobile.html" class="w-full text-center bg-tertiary text-on-tertiary border border-on-tertiary rounded py-2 font-label text-label-md uppercase">Pick Grams</a>
+      </article>
+
+      <article class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-col gap-2">
+          <a href="../product-detail-mobile/ProductDetailMobile.html" class="block h-28 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBs_Av2-bZc0xAxx8ZUTXLoNfXXyddAqJVdaTv9lsSAf2fyCgK3ukQzRntXPgQb8ewNoXntm5vxPqPlaHpU_hoWHPP-q3QigH99IB17i_z1M98yozut-5GBArf6-uPKk8dDWMK9GBwtP2dHJBzFv_D2wTbdS-Txad2BsgNndO2g8EC3exzSreDPa-ywLIYrFtGvQbgo1VZB62C4JPo2GGlydXq0-Aqkv9HEWjU7rDnAdwAUJGDdQwRSXA" alt="Sour Melon Rings" class="w-full h-full object-cover" data-stitch-original-src="03671eec2731e258===../../images/gummies_sour_rings.jpg">
+          </a>
+          <h2 class="font-title text-title-md text-on-surface">Sour Rings</h2>
+          <span class="font-mono text-mono-sm text-secondary-container tabular-nums">100mg • $24</span>
+        </div>
+        <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="w-full text-center bg-primary text-on-primary border border-on-surface rounded py-2 font-label text-label-md uppercase">Add to Bag</a>
+      </article>
+
+      <article class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-col gap-2">
+          <a href="../product-detail-mobile/ProductDetailMobile.html" class="block h-28 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfcKYemeJn4jW07iGfqrdfvPO2Py_Dl2p9zbev2F0z6i9o6BgIJnEOcAgCYFzKCT8ET9dLDn-8RM6dTRXkqQRPhBQ8IubT6vatH0zLb3i_ETgzVGI1GrPHHW2zi9EI1Ki5-MCUuSzkrZzyWN_xagzQVhN3Yn440ujDQ4AsMD4R8KauNDl0BGVYFIqvIJFhkFKVCPA_Sg21_Rdc8J64Q2xWLK8bu5FzXjjfiZpQWATitstDXcMuts7n" alt="Nightshift CBD" class="w-full h-full object-cover" data-stitch-original-src="0ff5dd8faefa6494===../../images/cbd_relief_drops.jpg">
+          </a>
+          <h2 class="font-title text-title-md text-on-surface">Nightshift CBD</h2>
+          <span class="font-mono text-mono-sm text-tertiary tabular-nums">1500mg • $54</span>
+        </div>
+        <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="w-full text-center bg-primary text-on-primary border border-on-surface rounded py-2 font-label text-label-md uppercase">Add to Bag</a>
+      </article>
+
+      <article class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-col gap-2">
+          <a href="../product-detail-mobile/ProductDetailMobile.html" class="block h-28 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCppLtNERB03bH3IBVWqcLDgKT7VR8gfgpcZcHVijUQNMvyx2kKgT-208Wtn6qwcyYlMkN5J0hksfjX6VUrbNr8APkRKUglyUihcuLDnxmgsoMgpuvRTNKPlld4eiWaJYBwvXDpuxNY4v1L0HvNy82WCQctG_iD9ZwJLE_fll5pJ_pOXp-gwXKr5i4IQAFTJSFbJpT3bRZipppjuXoGEo9AQE3TmE8_8CbTFvMlYcTGq3iRag" alt="Drop 04 Hoodie" class="w-full h-full object-cover" data-stitch-original-src="cca38637ddf20538===../../images/merch_hoodie.jpg">
+          </a>
+          <h2 class="font-title text-title-md text-on-surface">Drop 04 Hoodie</h2>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">480GSM • $88</span>
+        </div>
+        <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="w-full text-center bg-primary text-on-primary border border-on-surface rounded py-2 font-label text-label-md uppercase">Add to Bag</a>
+      </article>
+
+      <article class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-col gap-2">
+          <a href="../product-detail-mobile/ProductDetailMobile.html" class="block h-28 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC7QjNpItzq_mfyLtolENgllZMO0MaW_6VEIMoqS-keqiZ7XbVHl73SDpLGOP9LUvPWsWWJPCLnVHNsK1BL8OnNqubq2SrYysvWP6hRbkLh4vPYUKYVR31l9hyk9Rx2AacJnY5_jcFrGdlxvkGxZ5NBlIhSQfbcVRMiM_Nb0UMxKScg9tp5_UHg8KvYbXeU_WCI65Wr8wzMSgSIZe-WEitiEbrhuFvreUKlpe0FwXNQAJz-iRk" alt="Crown Snapback &amp; Tee" class="w-full h-full object-cover" data-stitch-original-src="01cc406d84f01c49===../../images/merch_snapback.jpg">
+          </a>
+          <h2 class="font-title text-title-md text-on-surface">Crown Hat &amp; Tee</h2>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">Bundle • $58</span>
+        </div>
+        <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="w-full text-center bg-primary text-on-primary border border-on-surface rounded py-2 font-label text-label-md uppercase">Add to Bag</a>
+      </article>
+
+      <article class="bg-surface-container-low border-2 border-outline rounded p-3 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-col gap-2">
+          <a href="../product-detail-mobile/ProductDetailMobile.html" class="block h-28 rounded border border-outline-variant overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLkfXrMEUEUb6DU_8VQxn3-ost1OMZ8Gu5hj7JLjl2e_zYydy_ki6x7u4tgQFnlm_q34WlqtX4-hZgEWv9TxqdTZ9k7gOBeb8Zuc3rn9s2_EFWRFjpe0DDpEYznK7XaHDmwrTgQrV2w4UlCgAYVExXe9r1W_XSVBkc-1nAtw_GDA0OzCjOtonTUdZ0EiFOF1TvWpJ0aoTp-Ytl-xXCACeEHJr2cL-mTw-QTY7ezywu5tsoDzi7" alt="Prism Glass Rig" class="w-full h-full object-cover" data-stitch-original-src="4765acf7aab80754===../../images/gear_glass_rig.jpg">
+          </a>
+          <h2 class="font-title text-title-md text-on-surface">Prism Glass Rig</h2>
+          <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums">7mm • $120</span>
+        </div>
+        <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="w-full text-center bg-primary text-on-primary border border-on-surface rounded py-2 font-label text-label-md uppercase">Add to Bag</a>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- Sticky Mobile Bottom Nav -->
+  <nav aria-label="Mobile Navigation" class="fixed bottom-0 inset-x-0 z-30 bg-surface-container-lowest border-t-2 border-outline grid grid-cols-4 py-2 px-2">
+    <a href="../storefront-mobile/StickyLeafHomeMobile.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+      <span class="font-label text-label-sm uppercase">Drops</span>
+    </a>
+    <a href="../catalog-mobile/ShopCatalogMobile.html" class="flex flex-col items-center gap-0.5 text-tertiary">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">grid_view</span>
+      <span class="font-label text-label-sm uppercase">Menu</span>
+    </a>
+    <a href="../product-detail-mobile/ProductDetailMobile.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">scale</span>
+      <span class="font-label text-label-sm uppercase">Grams</span>
+    </a>
+    <a href="../cart-checkout-mobile/CartCheckoutMobile.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+      <span class="font-label text-label-sm uppercase">Bag (3)</span>
+    </a>
+  </nav>
+
+
+
+</body></html>
